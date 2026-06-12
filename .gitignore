@@ -1,0 +1,9 @@
+__pychache__
+exports
+pagesaves*
+parsed
+*.xlsx
+*.zip
+*.ipynb
+*.json
+*.zip
